@@ -89,6 +89,15 @@ export const experience = [
           caption: 'Boîtier électronique conçu sous Autodesk Inventor, l’une des pièces imprimées en 3D pendant le stage.',
         },
       },
+      {
+        type: 'image', src: 'media/pucp/gait-simulator-cad.png', width: 530, height: 732,
+        alt: 'Isometric CAD view of the gait simulator with a red frame, vertical guide rails and motor assemblies.',
+        caption: 'CAD model of the PUCP team’s gait simulator.',
+        fr: {
+          alt: 'Vue CAO isométrique du simulateur de marche avec son châssis rouge, ses guidages verticaux et ses moteurs.',
+          caption: 'Vue CAO du simulateur de marche de l’équipe PUCP.',
+        },
+      },
     ],
     documents: [{ src: 'media/pucp/gait-simulators-state-of-the-art.pdf', title: 'Read the full state-of-the-art review', lang: 'en' }],
   },
