@@ -1,0 +1,10 @@
+{
+  "name": "louis-fromont-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs"
+  }
+}
