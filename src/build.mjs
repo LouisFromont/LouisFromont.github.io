@@ -202,7 +202,7 @@ function home(lang, { profile, experience, education, skills, projects }) {
         <p>${escape(job.description)}</p>
         ${job.contributions?.length ? `<ul class="contributions">${job.contributions.map((item) => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}
         ${tags(job.tools)}
-        ${gallery(job.media, href, lang)}
+        ${gallery(job.media, href, lang, job.media.length > 1)}
         ${documentLinks(job.documents, href)}
       </article>`).join(''))}
       ${homeSection('education', text.educationSkills, `
@@ -213,7 +213,7 @@ function home(lang, { profile, experience, education, skills, projects }) {
         </article>`).join('')}</div>
         <div class="skills-list"><h3 class="subsection-title">${escape(text.skills)}</h3>${termList(skills)}</div>
       `)}
-      ${homeSection('hobbies', text.hobbies, termList(profile.hobbies))}
+      ${homeSection('hobbies', text.hobbies, termList(profile.hobbies) + gallery(profile.hobbyPhotos ?? [], href, lang, true))}
       ${homeSection('contact', text.contact, `<a class="contact-email" href="mailto:${escape(profile.email)}">${escape(profile.email)}</a>
         <div class="profile-links"><a href="${escape(profile.linkedin)}">LinkedIn</a><a href="${escape(profile.github)}">GitHub</a></div>`)}
     </div>
@@ -322,6 +322,7 @@ for (const project of projects) {
 await Promise.all([
   ...Object.values(profile.resumes).map(validateAsset),
   ...(profile.heroPhoto ? [validateMedia(profile.heroPhoto)] : []),
+  ...(profile.hobbyPhotos ?? []).map(validateMedia),
   ...[...experience, ...projects].flatMap(({ media }) => media).map(validateMedia),
   ...projects.flatMap(({ mediaGroups = [] }) => mediaGroups.flatMap(({ media }) => media)).map(validateMedia),
 ]);
