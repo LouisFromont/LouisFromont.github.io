@@ -16,8 +16,8 @@ export const french = {
     hobbies: [
       ['Football', 'Je joue dans l’équipe d’IMT Atlantique.'],
       ['Tennis', 'Classé 15/1.'],
-      ['Autres sports', 'Course à pied, natation et randonnée.'],
-      ['Autres centres d’intérêt', 'Robotique, biomécanique et nouvelles technologies.'],
+      ['Autres', 'Course à pied, natation, randonnée, échecs et voyage en sac à dos.'],
+      ['Centres d’intérêt techniques', 'Robotique, biomécanique et nouvelles technologies.'],
     ],
   },
   experience: {

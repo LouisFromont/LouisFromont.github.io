@@ -31,8 +31,28 @@ export const profile = {
   hobbies: [
     ['Football', 'I play for the IMT Atlantique football team.'],
     ['Tennis', 'Ranked 15/1 in the French system.'],
-    ['Other sports', 'Running, swimming and hiking.'],
-    ['Other interests', 'Robotics, biomechanics and emerging technologies.'],
+    ['Other', 'Running, swimming, hiking, chess and backpacking.'],
+    ['Technical interests', 'Robotics, biomechanics and emerging technologies.'],
+  ],
+  hobbyPhotos: [
+    {
+      type: 'image', src: 'media/imt-football-match.jpg', width: 1056, height: 658,
+      alt: 'IMT Atlantique player in blue about to strike the ball, between two opponents in red.',
+      caption: 'Playing for IMT Atlantique Brest.',
+      fr: {
+        alt: 'Un joueur d’IMT Atlantique en bleu s’apprête à frapper le ballon entre deux adversaires en rouge.',
+        caption: 'En match avec IMT Atlantique Brest.',
+      },
+    },
+    {
+      type: 'image', src: 'media/imt-football-team.jpg', width: 1056, height: 655,
+      alt: 'The IMT Atlantique football team posing together on the pitch.',
+      caption: 'The IMT Atlantique football team.',
+      fr: {
+        alt: 'L’équipe de football d’IMT Atlantique pose sur le terrain.',
+        caption: 'L’équipe de football d’IMT Atlantique.',
+      },
+    },
   ],
 };
 
@@ -50,7 +70,26 @@ export const experience = [
       'Wrote a literature review comparing bench tests, numerical simulation and hardware-in-the-loop methods for evaluating prostheses.',
     ],
     tools: ['ESP32', 'Sensor integration', 'Autodesk Inventor'],
-    media: [],
+    media: [
+      {
+        type: 'image', src: 'media/pucp-gait-simulator.jpg', width: 440, height: 491,
+        alt: 'Robotic gait simulator with a red frame, vertical guide rails and a wired control cabinet.',
+        caption: 'Robotic gait simulator in the PUCP laboratory.',
+        fr: {
+          alt: 'Simulateur robotisé de marche avec un châssis rouge, des rails de guidage verticaux et une armoire de commande câblée.',
+          caption: 'Simulateur robotisé de marche dans le laboratoire de la PUCP.',
+        },
+      },
+      {
+        type: 'image', src: 'media/pucp-printed-enclosure.jpg', width: 1000, height: 563,
+        alt: 'Open purple electronics enclosure with a red push button and a cable gland.',
+        caption: 'Electronics enclosure designed in Autodesk Inventor, one of the parts 3D-printed during the internship.',
+        fr: {
+          alt: 'Boîtier électronique violet ouvert avec un bouton-poussoir rouge et un presse-étoupe.',
+          caption: 'Boîtier électronique conçu sous Autodesk Inventor, l’une des pièces imprimées en 3D pendant le stage.',
+        },
+      },
+    ],
     documents: [{ src: 'media/pucp/pucp-gait-simulators-review-en.pdf', title: 'Read the literature review summary', lang: 'en' }],
   },
   {
