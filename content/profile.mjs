@@ -11,7 +11,7 @@ export const profile = {
   email: 'louisfromont3@gmail.com',
   linkedin: 'https://linkedin.com/in/louis-fromont-6082182a1',
   github: 'https://github.com/LouisFromont',
-  siteUrl: 'https://louisfromont.github.io/louis-fromont-portfolio/',
+  siteUrl: 'https://louisfromont.github.io/',
   description: `Louis Fromont, final-year engineering student in ${specialization}. Robotics, autonomous systems and embedded engineering. Available from April 2027.`,
   resumes: {
     en: 'media/louis-fromont-resume-en.pdf',
@@ -90,7 +90,7 @@ export const experience = [
         },
       },
     ],
-    documents: [{ src: 'media/pucp/pucp-gait-simulators-review-en.pdf', title: 'Read the literature review summary', lang: 'en' }],
+    documents: [{ src: 'media/pucp/gait-simulators-state-of-the-art.pdf', title: 'Read the full state-of-the-art review', lang: 'en' }],
   },
   {
     role: 'Data Engineering Intern',

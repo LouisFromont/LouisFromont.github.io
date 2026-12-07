@@ -32,7 +32,7 @@ export const french = {
         'J’ai rédigé une revue de littérature comparant les essais sur banc, la simulation numérique et les essais avec matériel dans la boucle pour évaluer des prothèses.',
       ],
       tools: ['ESP32', 'Intégration de capteurs', 'Autodesk Inventor'],
-      documents: [{ src: 'media/pucp/pucp-gait-simulators-review-fr.pdf', title: 'Consulter la synthèse de la revue', lang: 'fr' }],
+      documents: [{ src: 'media/pucp/gait-simulators-state-of-the-art.pdf', title: 'Lire l’état de l’art complet (en anglais)', lang: 'en' }],
     },
     'Bouygues Telecom': {
       role: 'Stage en ingénierie des données',
