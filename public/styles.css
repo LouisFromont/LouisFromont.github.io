@@ -136,7 +136,9 @@ img, video { display: block; max-width: 100%; height: auto; }
 .detail-aside .button, .repo-note { margin-top: 1rem; }
 .repo-note, figcaption { color: var(--muted); font-size: .9rem; }
 .gallery { display: grid; gap: .9rem; margin-top: .9rem; }
-#pucp .gallery figure { max-width: 14rem; }
+#hobbies .gallery { max-width: 44rem; }
+#pucp .gallery { max-width: 29rem; }
+#pucp .gallery:not(.gallery--wide) figure { max-width: 14rem; }
 .gallery img, .gallery video { border-radius: 5px; }
 .gallery figcaption { margin-top: .35rem; }
 .gallery figcaption strong { display: block; color: var(--ink); margin-bottom: .15rem; }
