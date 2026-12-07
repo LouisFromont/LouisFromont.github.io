@@ -13,33 +13,19 @@ export const projects = [
       ['OptiTrack and track mapping', 'I set up the OptiTrack system and compared an export of the vehicle’s rigid-body pose with an export of individual marker positions. The rigid-body export loses entire stretches. The marker export captures most of the circuit, so I used its XZ projection to reconstruct the track geometry.'],
       ['Next step', 'I’m integrating the vehicle and the MATLAB/Simulink control architecture. ROS integration is planned.'],
     ],
-    cover: 'media/driver-assistance/reference-trajectory.png',
+    cover: 'media/driver-assistance/vehicle-optitrack-markers.jpg',
     mediaLayout: 'details',
     mediaTitle: 'OptiTrack processing details',
-    mediaGroups: [{
-      title: { en: 'Vehicle prototype', fr: 'Prototype du véhicule' },
-      media: [
-        {
-          type: 'image', src: 'media/driver-assistance/vehicle-optitrack-markers.jpg', width: 846, height: 696,
-          alt: 'Scale vehicle on a workbench with spherical reflective markers on the front and upper mounts.',
-          caption: 'Prototype fitted with reflective markers for OptiTrack motion capture.',
-          fr: {
-            alt: 'Véhicule miniature sur un établi, avec des marqueurs réfléchissants sphériques à l’avant et sur les supports supérieurs.',
-            caption: 'Prototype équipé de marqueurs réfléchissants pour la capture de mouvement OptiTrack.',
-          },
-        },
-        {
-          type: 'image', src: 'media/driver-assistance/vehicle-chassis.jpg', width: 822, height: 656,
-          alt: 'Scale vehicle chassis with an exposed circuit board, wiring and a forward-facing camera.',
-          caption: 'Chassis view showing the onboard electronics and front camera.',
-          fr: {
-            alt: 'Châssis du véhicule miniature avec sa carte électronique, son câblage et sa caméra orientée vers l’avant.',
-            caption: 'Vue du châssis avec l’électronique embarquée et la caméra avant.',
-          },
-        },
-      ],
-    }],
     media: [
+      {
+        type: 'image', src: 'media/driver-assistance/vehicle-optitrack-markers.jpg', width: 846, height: 696,
+        alt: 'Scale vehicle on a workbench with spherical reflective markers on the front and upper mounts.',
+        caption: 'Prototype fitted with reflective markers for OptiTrack motion capture.',
+        fr: {
+          alt: 'Véhicule miniature sur un établi, avec des marqueurs réfléchissants sphériques à l’avant et sur les supports supérieurs.',
+          caption: 'Prototype équipé de marqueurs réfléchissants pour la capture de mouvement OptiTrack.',
+        },
+      },
       {
         type: 'image', src: 'media/driver-assistance/runs-004-and-005.png', width: 625, height: 624,
         alt: 'The outer track edge is plotted in blue as 004, and the inner edge is plotted in orange as 005. The X and Z axes are in metres.',
