@@ -19,6 +19,10 @@ const languageNames = { en: 'English', fr: 'Français' };
 const base = new URL(process.env.SITE_URL || profile.siteUrl);
 if (!base.pathname.endsWith('/')) base.pathname += '/';
 const absolute = (path) => new URL(path, base).href;
+const analyticsToken = process.env.CLOUDFLARE_WEB_ANALYTICS_TOKEN?.trim();
+const analyticsScript = analyticsToken
+  ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="${escape(JSON.stringify({ token: analyticsToken }))}"></script>`
+  : '';
 
 const nav = [['about', 'about'], ['projects', 'projects'], ['experience', 'experience'], ['education', 'educationSkills'], ['hobbies', 'hobbies'], ['contact', 'contact']];
 
@@ -72,7 +76,7 @@ function page({ lang, title, description, route = '', body, type = 'website' }) 
   </header>
   ${body}
   <footer class="footer"><div class="shell footer-inner"><span>${escape(profile.name)} <span aria-hidden="true">/</span> ${escape(text.portfolio)}</span><a href="${sectionHref}#contact">${escape(text.contact)}</a></div></footer>
-</body>
+${analyticsScript ? `  ${analyticsScript}\n` : ''}</body>
 </html>
 `;
 }
