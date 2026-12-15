@@ -12,6 +12,10 @@ function resetHomeSections() {
 
   const target = document.getElementById(location.hash.slice(1));
   if (!target?.closest('.home-section')) return;
+  if (target.matches('article.entry')) {
+    revealLinkedSection();
+    return;
+  }
 
   history.replaceState(history.state, '', location.href.split('#')[0]);
   window.scrollTo(0, 0);
