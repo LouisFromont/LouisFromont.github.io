@@ -93,16 +93,27 @@ export const experience = [
     documents: [{ src: 'media/pucp/gait-simulators-state-of-the-art.pdf', title: 'Read the full state-of-the-art review', lang: 'en' }],
   },
   {
+    id: 'bouygues-telecom',
     role: 'Data Engineering Intern',
     organization: 'Bouygues Telecom',
     location: 'Vélizy-Villacoublay, France',
     period: 'Sep 2025 – Mar 2026',
-    description: 'Enterprise data migration from Teradata to Google BigQuery.',
+    description: 'I helped migrate data pipelines from Teradata to Google BigQuery. My job was to check that the new pipelines produced the same results as the originals.',
     contributions: [
-      'Developed and validated migration workflows with SQL and Arcane ETL.',
-      'Investigated data discrepancies, debugged ETL processes and tracked code changes with Git.',
+      'I adapted SQL queries for BigQuery and tested the workflows I built in Arcane, the team’s ETL tool.',
+      'When results differed, I traced the discrepancy back through the transformations, corrected the logic and ran the tests again.',
+      'I documented the pipelines for the team and tracked code changes in Git.',
     ],
-    tools: ['SQL', 'BigQuery', 'Arcane ETL', 'Git'],
+    tools: ['SQL', 'Teradata', 'Google BigQuery', 'Arcane ETL', 'Git'],
+    example: {
+      title: 'Why counting rows can miss an error',
+      caption: 'Illustrative check using fictional order IDs',
+      rows: [
+        ['Teradata', 'A101', 'A102', 'A103', 'A104'],
+        ['BigQuery', 'A101', 'A102', 'A102', 'A104'],
+      ],
+      explanation: 'Both tables have four rows. Counting occurrences of each ID reveals that A102 appears twice in BigQuery and A103 is missing.',
+    },
     media: [],
   },
   {

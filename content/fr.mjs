@@ -37,11 +37,17 @@ export const french = {
     'Bouygues Telecom': {
       role: 'Stage en ingénierie des données',
       period: 'Sept. 2025 – mars 2026',
-      description: 'Migration des données de Teradata vers Google BigQuery.',
+      description: 'J’ai participé à la migration de traitements de données de Teradata vers Google BigQuery. Mon rôle était de vérifier que les nouveaux traitements donnaient les mêmes résultats que les anciens.',
       contributions: [
-        'J’ai développé et validé des flux de migration avec SQL et Arcane ETL.',
-        'J’ai analysé les écarts de données, débogué les traitements ETL et versionné les modifications avec Git.',
+        'J’ai adapté les requêtes SQL à BigQuery, puis développé et testé les chaînes de traitement dans Arcane, l’outil ETL de l’équipe.',
+        'En cas d’écart, j’examinais chaque étape du traitement pour isoler la transformation en cause. Je la corrigeais, puis je relançais les tests.',
+        'J’ai documenté les traitements pour l’équipe et suivi les modifications du code avec Git.',
       ],
+      example: {
+        title: 'Pourquoi le nombre de lignes ne suffit-il pas ?',
+        caption: 'Exemple de contrôle sur des numéros de commande fictifs',
+        explanation: 'Les deux tables comptent quatre lignes. En comptant les occurrences de chaque numéro, on repère un doublon dans BigQuery (A102) et une commande manquante (A103).',
+      },
     },
     'Corderie Clément': {
       role: 'Opérateur sur machines',
