@@ -120,6 +120,21 @@ function mediaDisclosure(title, content) {
   return `<details class="media-details"><summary>${escape(title)}</summary>${content}</details>`;
 }
 
+function comparisonExample({ title, caption, rows, explanation }) {
+  const [first, ...others] = rows;
+  const mismatches = first.map((value, i) => others.some((row) => row[i] !== value));
+  const body = rows.map(([label, ...values]) => {
+    const cells = values.map((value, i) =>
+      `<td${mismatches[i + 1] ? ' class="mismatch"' : ''}>${escape(value)}</td>`
+    ).join('');
+    return `<tr><th scope="row">${escape(label)}</th>${cells}</tr>`;
+  }).join('');
+  return mediaDisclosure(title, `<table class="comparison">
+    <caption>${escape(caption)}</caption>
+    <tbody>${body}</tbody>
+  </table><p>${escape(explanation)}</p>`);
+}
+
 function schematic(project, text) {
   return `<figure class="schematic">
     <figcaption class="schematic-caption">${escape(text.workflow)}</figcaption>
@@ -206,6 +221,7 @@ function home(lang, { profile, experience, education, skills, projects }) {
         <p>${escape(job.description)}</p>
         ${job.contributions?.length ? `<ul class="contributions">${job.contributions.map((item) => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}
         ${tags(job.tools)}
+        ${job.example ? comparisonExample(job.example) : ''}
         ${gallery(job.media, href, lang, job.media.length > 1)}
         ${documentLinks(job.documents, href)}
       </article>`).join(''))}
@@ -334,7 +350,9 @@ function translated(records, translations, key) {
   return records.map((record) => {
     const translation = translations[record[key]];
     if (!translation) throw new Error(`Missing French translation for ${record[key]}`);
-    return { ...record, ...translation };
+    const localized = { ...record, ...translation };
+    if (record.example) localized.example = { ...record.example, ...translation.example };
+    return localized;
   });
 }
 
